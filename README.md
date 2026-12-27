@@ -2,6 +2,12 @@
 
 一套基于 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[Deno](https://docs.deno.com/runtime/getting_started/installation/) 和 [FFmpeg](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases) 的本地下载方案，支持下载 YouTube 最高画质 MP4 与按时间段截取片段，免改系统环境变量，开箱即用。
 
+![Video Extract · yt-dlp / FFmpeg / Deno](.github/overview.svg)
+
+**先核对一段时间码**　用自己有权下载的素材练习截取。示例区间 01:20 到 02:45 是 85 秒，导出后先核对两个端点。登录凭据只能保存在本机。
+
+[查看 Windows 配置脚本](setup-yt.ps1)
+
 ## 一、Windows 配置与下载
 
 ### 方式 A：使用一键脚本（推荐）
